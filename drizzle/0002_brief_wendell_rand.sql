@@ -1,0 +1,1 @@
+ALTER TABLE "investigations" ADD COLUMN "synthesis_started_at" timestamp with time zone;
